@@ -1,40 +1,66 @@
 # Competitive Programming
 
-My practice log for Codeforces and similar judges. Goal: reach Pupil.
+My C++ problem-solving workspace for Codeforces, ICPC, CSES, and structured training sheets.
 
-Every problem is on a page, easy to hard. Click a problem to open it, tick `Solved`, and add the link to my solution.
+## Training progress
 
-## Pages
+- [ ] Mostafa Saad — Junior Training Sheet (V7.0)
+- [ ] Short Codeforces Problems
+- [ ] CSES Problem Set
 
-<!-- progress:start -->
-| Page | Solved | Core | % |
-|---|---:|---:|---:|
-| [Complete Search](topics/01-complete-search.md) | 0 / 84 | 0 / 54 | 0% |
-| [Bit Manipulation](topics/02-bit-manipulation.md) | 0 / 23 | 0 / 20 | 0% |
-| [Greedy](topics/03-greedy.md) | 0 / 148 | 0 / 95 | 0% |
-| [DP](topics/04-dp.md) | 0 / 146 | 0 / 52 | 0% |
-| [Graph](topics/05-graph.md) | 0 / 189 | 0 / 82 | 0% |
-| [Other Topics](topics/06-other-topics.md) | 0 / 518 | - | 0% |
-| [Unlabeled](topics/07-unlabeled.md) | 0 / 524 | - | 0% |
-| **Total** | **0 / 1632** | **0 / 303** | **0%** |
-<!-- progress:end -->
+Use the topic pages to track individual problems. A checked problem should have a solution link whenever possible.
 
-`Core` is the main set for the goal. The rest is harder or optional.
+## Topic roadmap
 
-## How I use it
+| Topic | Problems | Progress |
+|---|---|---|
+| [Complete Search](topics/01-complete-search.md) | 84 | 0 / 84 |
+| [Bit Manipulation](topics/02-bit-manipulation.md) | 23 | 0 / 23 |
+| [Greedy](topics/03-greedy.md) | 148 | 0 / 148 |
+| [Dynamic Programming](topics/04-dp.md) | 146 | 0 / 146 |
+| [Graph Theory](topics/05-graph.md) | 189 | 0 / 189 |
+| [Other Topics](topics/06-other-topics.md) | 518 | 0 / 518 |
+| [Unsorted Problems](topics/07-unlabeled.md) | 524 | 0 / 524 |
+| **Total** | **1,632** | **0 / 1,632** |
 
-1. Open a page and click a problem.
-2. Solve it. Save the code in `solutions/` or use a submission link.
-3. Change `- [ ] Solved` to `- [x] Solved`, then replace `_not added yet_` with the link.
-4. Push. The workflow updates the icons and the tables above.
+The **Core** subset contains 303 priority problems. The remaining problems are additional practice and review.
 
-To update by hand: `python scripts/sync_progress.py`
+## Repository structure
 
-## Notes
+```text
+Competitive-Programming/
+├── topics/                 # Problem lists and checklists
+├── solutions/              # My C++ implementations, organized by topic
+├── contests/
+│   ├── codeforces/         # Contest solutions and upsolving
+│   └── icpc/               # ICPC practice and contest work
+├── data/                   # Problem dataset and page configuration
+├── scripts/                # Local progress and page-generation scripts
+├── .github/workflows/      # Automatic progress updates
+└── README.md
+```
 
-- `~` before a number means the difficulty is my estimate, not a Codeforces rating.
-- Problem data: `data/problems.csv`. The page list: `data/pages.json`.
+## How to use
 
-## Credits
+1. Open a topic page and choose a problem.
+2. Solve it in C++.
+3. Save the implementation under the matching folder in `solutions/`.
+4. Tick `Solved` and add the solution path or submission link.
+5. Run `python scripts/sync_progress.py` to refresh the progress tables.
 
-Problems come from Mostafa Saad's Junior Training Sheet (V7.0) and the Short Codeforces Problems list. I added a few from CSES and Codeforces.
+To regenerate topic pages from the dataset, run `python scripts/build_pages.py`. This does not overwrite existing pages unless explicitly forced.
+
+## Problem-solving workflow
+
+For each problem, focus on:
+- Understanding the statement and constraints.
+- Identifying the intended idea and data structures.
+- Proving why the approach works.
+- Analyzing time and space complexity.
+- Implementing, testing edge cases, and reviewing the solution.
+
+For contests, record the problems solved during the contest and upsolve the remaining ones afterward.
+
+## Sources
+
+The problem collection includes Mostafa Saad's Junior Training Sheet (V7.0), the Short Codeforces Problems list, CSES, and selected Codeforces problems.

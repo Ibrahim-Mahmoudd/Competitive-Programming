@@ -1,0 +1,16 @@
+# C++ build output
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.class
+a.out
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
